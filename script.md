@@ -1,3 +1,8 @@
+--[[ 
+   Lütfen Özgün G kanalına abone olunuz.
+     Eğer bu video 5 like ve üzeri alırsa 
+      Big paintball hilesi yayınlanacaktır.
+]]
 -- Distribution by Cheat.gg
 
 
